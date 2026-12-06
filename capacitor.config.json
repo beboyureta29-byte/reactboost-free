@@ -1,0 +1,6 @@
+{
+  "appId": "com.reactboostfree.app",
+  "appName": "ReactBoost Free",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

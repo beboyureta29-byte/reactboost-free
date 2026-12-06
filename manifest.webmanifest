@@ -1,0 +1,10 @@
+{
+  "name": "ReactBoost Free",
+  "short_name": "ReactBoost",
+  "description": "A free manual Facebook engagement tracker.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f0f2f5",
+  "theme_color": "#1877f2",
+  "icons": []
+}
